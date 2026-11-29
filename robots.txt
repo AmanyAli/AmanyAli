@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace with your real GitHub Pages address, then remove this comment:
-# Sitemap: https://YOUR-USERNAME.github.io/sitemap.xml
+Sitemap: https://amanyali.github.io/AmanyAli/sitemap.xml
